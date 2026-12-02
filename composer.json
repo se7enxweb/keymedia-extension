@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/keymedia-extension",
     "description": "KeyMedia for Exponential: a datatype, an Online Editor custom tag and an admin tab that connect content to the KeyMedia media service, with search, upload, tags and named crops of images and video.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential-legacy",
@@ -58,10 +58,11 @@
     "require": {
         "php": ">=8.0",
         "ext-curl": "*",
-        "se7enxweb/exponential-legacy-installer": "*",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6",
         "keyteqlabs/ezote": "1.0.*"
     },
     "extra": {
+        "exponential-extension-name": "keymedia",
         "ezpublish-legacy-extension-name": "keymedia",
         "installer-name": "keymedia"
     }
