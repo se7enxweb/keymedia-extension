@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/keymedia-extension",
-    "description": "KeyMedia for Exponential: a datatype, an Online Editor custom tag and an admin tab that connect content to the KeyMedia media service, with search, upload, tags and named crops of images and video.",
+    "description": "KeyMedia for Exponential: a datatype, an Online Editor custom tag and an admin tab that connect content to the KeyMedia media service, with search, upload, tags and named crops of images and video. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
     "type": "exponential-extension",
     "keywords": [
         "exponential",
@@ -62,6 +62,7 @@
         "keyteqlabs/ezote": "1.0.*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "exponential-extension-name": "keymedia",
         "ezpublish-legacy-extension-name": "keymedia",
         "installer-name": "keymedia"

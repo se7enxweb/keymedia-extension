@@ -357,3 +357,5 @@ fork for Exponential as `se7enxweb/keymedia-extension`.
 
 - Copyright (C) 2011 - 2016 Keyteq AS
 - Copyright (C) 1998 - 2026 7x
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
